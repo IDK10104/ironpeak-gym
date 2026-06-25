@@ -216,7 +216,7 @@ function Hero() {
       {/* Right — image */}
       <div className="relative min-h-[50vh] lg:min-h-0 order-1 lg:order-2 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1400&q=80"
+          src="/hero.jpg"
           alt="Athletin trainiert im IronPeak Gym München"
           width="1400"
           height="1867"
